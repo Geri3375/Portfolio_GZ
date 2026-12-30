@@ -1,8 +1,8 @@
 import { CaseStudyPage, type CaseStudy } from "@/components/CaseStudyPage";
-import scadaImage from "@/assets/Project_Images/W1D.png";
+import scadaImage from "@/assets/Project_Images/W1D.svg";
 import bioreactorImage from "@/assets/Project_Images/B1.png";
-import medicalImage from "@/assets/Project_Images/Hi1_D.png";
-import coffeeImage from "@/assets/Project_Images/K1.png";
+import medicalImage from "@/assets/Project_Images/Hi1_D.svg";
+import coffeeImage from "@/assets/Project_Images/K1.svg";
 
 const studies: CaseStudy[] = [
   { title: "Industrial SCADA UX Modernization", context: "Modernize the user experience of an industrial SCADA system while preserving its powerful functionality and flexibility.", contribution: "I redesign key operator workflows, establish reusable UI patterns, and develop a consistent design system for industrial control interfaces.", outcome: "A modern and coherent interface that improves usability, accelerates daily operations, and provides a scalable UX foundation.", image: scadaImage, imageAlt: "Industrial SCADA control interface" },

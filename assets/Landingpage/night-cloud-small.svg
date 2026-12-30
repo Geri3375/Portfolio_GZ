@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="19" viewBox="0 0 24 19" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="cloud" clip-path="url(#clip0_0_86)">
+<g id="Vector">
+<use xlink:href="#stroke0_0_86" fill="#525252"/>
+<mask id="stroke1_0_86" fill="white">
+<use xlink:href="#stroke0_0_86"/>
+</mask>
+<path d="M17.2759 18.9899H5.30951C2.36869 18.9616 0.00725632 16.5121 0.0350688 13.5188C0.0578813 11.0657 1.69657 8.93407 4.03044 8.32157C3.21276 -0.789078 15.8239 -3.21431 18.3223 5.54047C21.9483 6.12713 24.4205 9.59478 23.8441 13.2855C23.3308 16.5724 20.5456 18.9913 17.2759 18.9899Z" stroke-width="2" stroke="#525252" mask="url(#stroke1_0_86)"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_86">
+<rect width="24" height="19" fill="white"/>
+</clipPath>
+<path id="stroke0_0_86" d="M17.2759 18.9899H5.30951C2.36869 18.9616 0.00725632 16.5121 0.0350688 13.5188C0.0578813 11.0657 1.69657 8.93407 4.03044 8.32157C3.21276 -0.789078 15.8239 -3.21431 18.3223 5.54047C21.9483 6.12713 24.4205 9.59478 23.8441 13.2855C23.3308 16.5724 20.5456 18.9913 17.2759 18.9899Z"/>
+</defs>
+</svg>

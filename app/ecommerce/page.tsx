@@ -1,5 +1,5 @@
 import { CaseStudyPage, type CaseStudy } from "@/components/CaseStudyPage";
-import workwearImage from "@/assets/Project_Images/W2D.png";
+import workwearImage from "@/assets/Project_Images/W2D.svg";
 import omnichannelImage from "@/assets/Project_Images/E1D,M.png";
 
 const studies: CaseStudy[] = [

@@ -1,7 +1,7 @@
 import { CaseStudyPage, type CaseStudy } from "@/components/CaseStudyPage";
-import collaborativeImage from "@/assets/Project_Images/RMB1D.png";
-import enterpriseImage from "@/assets/Project_Images/Impl1D.png";
-import wasteImage from "@/assets/Project_Images/Abfallentsorgung1D.png";
+import collaborativeImage from "@/assets/Project_Images/RMB1D.svg";
+import enterpriseImage from "@/assets/Project_Images/Impl1D.svg";
+import wasteImage from "@/assets/Project_Images/Abfallentsorgung1D.svg";
 
 const studies: CaseStudy[] = [
   { title: "Collaborative Construction Planning", context: "Replace fragmented Excel-based planning with a collaborative cloud-based SaaS platform while supporting complex construction workflows across multiple stakeholders.", contribution: "I translate complex planning workflows into intuitive user experiences by designing end-to-end interaction concepts, high-fidelity prototypes, and a scalable design system.", outcome: "A unified user experience that simplifies planning, improves collaboration, and establishes a scalable foundation for future product development.", image: collaborativeImage, imageAlt: "Collaborative construction planning interface" },
