@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import heroImage from "@/assets/Landingpage/Hero_Gerold_Zbinden.png";
 import legoImage from "@/assets/Landingpage/Hero_Lego_Gerold.png";
+import mobileLegoImage from "@/assets/Landingpage/mobile-figure.png";
 import portraitImage from "@/assets/Landingpage/Foto_Gerold_Zbinden.png";
 import mobileKelpyImage from "@/assets/Landingpage/kelpy-mobile.svg";
 import kelpyImage from "@/assets/Landingpage/kelpy-desktop.svg";
@@ -133,7 +134,10 @@ export default function Home() {
             <source media="(max-width: 620px)" srcSet={nightMobileImage.src} />
             <Image className="home-hero__background" src={nightImage} alt="" fill unoptimized />
           </picture>
-          <Image className="home-hero__lego day" src={legoImage} alt="" priority sizes="32vw" />
+          <picture className="home-hero__figure day">
+            <source media="(max-width: 620px)" srcSet={mobileLegoImage.src} />
+            <Image className="home-hero__lego" src={legoImage} alt="" priority sizes="32vw" />
+          </picture>
           <nav className="home-hero__navigation" aria-label="Portfolio sections">
             <a className="home-hero__link home-hero__link--know" href="#know-how"><span>Know how</span></a>
             <a className="home-hero__link home-hero__link--work" href="#my-work"><span>My work</span></a>
