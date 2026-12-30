@@ -12,8 +12,6 @@ import hmiImage from "@/assets/Landingpage/hmi.svg";
 import nightImage from "@/assets/Landingpage/night.png";
 import nightMobileImage from "@/assets/Landingpage/night-mobile.png";
 import personIcon from "@/assets/Landingpage/person.svg";
-import emailIcon from "@/assets/Landingpage/email.svg";
-import phoneIcon from "@/assets/Landingpage/phone.svg";
 import figmaIcon from "@/assets/Icons/figma.svg";
 import axureIcon from "@/assets/Icons/axure.svg";
 import protopieIcon from "@/assets/Icons/protopie.svg";
@@ -182,9 +180,9 @@ export default function Home() {
             <p>For over 10 years, I have been working in the user-centered development of digital products across B2B, B2C and B2E environments, with experience in industrial software platforms, e-commerce, HMI, financial services and public-sector applications. As a Usability Consultant, I translate user research and business requirements into intuitive interaction concepts, scalable design systems, and evidence-based functional specifications, guided by international usability standards such as EN ISO 9241.</p>
           </div>
           <address>
-            <Image className="contact-icon desktop-only" src={personIcon} alt="" />
-            <a href="mailto:gerold.zbinden@gmail.com"><Image className="contact-icon mobile-only" src={emailIcon} alt="" /><span><span className="mobile-only">Email</span>gerold.zbinden@gmail.com</span></a>
-            <a href="tel:+41792073975"><Image className="contact-icon mobile-only" src={phoneIcon} alt="" /><span><span className="mobile-only">Mobile</span>+41 79 207 39 75</span></a>
+            <Image className="contact-icon" src={personIcon} alt="" />
+            <a href="mailto:gerold.zbinden@gmail.com">gerold.zbinden@gmail.com</a>
+            <a href="tel:+41792073975">+41 79 207 39 75</a>
           </address>
           <Image className="about-section__portrait" src={portraitImage} alt="Portrait of Gerold Zbinden" sizes="(max-width: 620px) 202px, 205px" />
         </div>
