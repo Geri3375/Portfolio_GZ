@@ -12,7 +12,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           try {
             const theme = localStorage.getItem("theme");
             if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
-          } catch { /* Use the system preference when storage is unavailable. */ }
+          } catch { /* Keep the light default when storage is unavailable. */ }
         ` }} />
       </head>
       <body>{children}</body>
