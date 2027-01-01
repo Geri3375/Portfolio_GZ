@@ -129,15 +129,23 @@ export default function Home() {
           <ThemeToggle />
         </div>
         <div className="home-hero__media">
-          <Image className="home-hero__background day" src={heroImage} alt="" fill priority sizes="(max-width: 1280px) 100vw, 1280px" />
-          <picture className="night">
-            <source media="(max-width: 620px)" srcSet={nightMobileImage.src} />
-            <Image className="home-hero__background" src={nightImage} alt="" fill unoptimized />
-          </picture>
-          <picture className="home-hero__figure day">
-            <source media="(max-width: 620px)" srcSet={mobileLegoImage.src} />
-            <Image className="home-hero__lego" src={legoImage} alt="" priority sizes="32vw" />
-          </picture>
+          <div className="home-hero__scene" aria-hidden="true">
+            <Image className="home-hero__background" src={heroImage} alt="" fill priority sizes="(max-width: 1280px) 100vw, 1280px" />
+            <picture className="home-hero__figure">
+              <source media="(max-width: 620px)" srcSet={mobileLegoImage.src} />
+              <Image className="home-hero__lego" src={legoImage} alt="" priority sizes="32vw" />
+            </picture>
+            <span className="home-hero__art home-hero__art--know" />
+            <span className="home-hero__art home-hero__art--work" />
+          </div>
+          <div className="home-hero__scene home-hero__scene--night" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 620px)" srcSet={nightMobileImage.src} />
+              <Image className="home-hero__background" src={nightImage} alt="" fill unoptimized />
+            </picture>
+            <span className="home-hero__art home-hero__art--know" />
+            <span className="home-hero__art home-hero__art--work" />
+          </div>
           <nav className="home-hero__navigation" aria-label="Portfolio sections">
             <a className="home-hero__link home-hero__link--know" href="#know-how"><span>Know how</span></a>
             <a className="home-hero__link home-hero__link--work" href="#my-work"><span>My work</span></a>

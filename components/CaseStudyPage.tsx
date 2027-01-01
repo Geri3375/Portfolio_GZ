@@ -1,5 +1,5 @@
 import Image, { type StaticImageData } from "next/image";
-import Link from "next/link";
+import { StudyHeading } from "./StudyHeading";
 
 type Screen = {
   src: StaticImageData;
@@ -55,10 +55,7 @@ function Device({ screen, phone = false }: { screen: Screen; phone?: boolean }) 
 export function CaseStudyPage({ title, studies }: { title: string; studies: CaseStudy[] }) {
   return (
     <main className="study-page">
-      <header className="study-heading">
-        <Link href="/#my-work" aria-label="Back to My work" className="study-back" />
-        <h1>{title}</h1>
-      </header>
+      <StudyHeading title={title} />
       {studies.map((study) => (
         <article key={study.title}>
           <h2>{study.title}</h2>

@@ -2,17 +2,11 @@
 
 import { useState, useSyncExternalStore } from "react";
 
-const darkPreference = "(prefers-color-scheme: dark)";
-
-function subscribe(onChange: () => void) {
-  const media = window.matchMedia(darkPreference);
-  media.addEventListener("change", onChange);
-  return () => media.removeEventListener("change", onChange);
-}
+// Read the saved theme applied by the layout after hydration.
+const subscribe = () => () => {};
 
 function getDarkMode() {
-  const theme = document.documentElement.dataset.theme;
-  return theme ? theme === "dark" : window.matchMedia(darkPreference).matches;
+  return document.documentElement.dataset.theme === "dark";
 }
 
 export function ThemeToggle() {
