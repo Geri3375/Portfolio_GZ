@@ -9,8 +9,9 @@
   min-height: 100svh;
   align-content: start;
 }
-.workflow-page .study-heading { margin-bottom: 42px; }
-.workflow-page .study-heading h1 { font-size: clamp(28px, 7.35vw, 57px); }
+.workflow-page .study-heading { margin-bottom: 42px; font-size: 16px; }
+/* Reserve 48px for page padding and 85px for the back button and gap. */
+.workflow-page .study-heading h1 { font-size: min(56px, (100vw - 133px) / 11.5); }
 .workflow-legend, .workflow-legend li, .workflow-label, .workflow-icons, .workflow-roles {
   display: flex;
   align-items: center;
