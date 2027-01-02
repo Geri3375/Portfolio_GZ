@@ -201,7 +201,12 @@ main#top { max-width: 1280px; margin-inline: auto; background: var(--bg); }
     background: #f1e4d0;
   }
   .home-hero__art--work::before { inset: 0; background-size: 100% 100%; background-image: url("../assets/Landingpage/mobile-work.svg"); }
-  .home-hero__figure::before { background-image: url("../assets/Landingpage/mobile-chest.svg"); }
+  .home-hero__figure::before {
+    /* Cover the original two-line lettering, including the top of the final t. */
+    inset: 38.9% 33% 44% 29%;
+    background-size: 100% 100%;
+    background-image: url("../assets/Landingpage/mobile-chest.svg");
+  }
   .home-hero__figure::after { background-image: url("../assets/Landingpage/mobile-about.svg"); }
 }
 .home-hero__link:focus-visible { outline: 3px solid white; outline-offset: 4px; }
