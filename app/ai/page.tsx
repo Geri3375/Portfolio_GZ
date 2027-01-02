@@ -12,6 +12,7 @@ type Step = {
   mobileDetails?: string;
   reverse?: string;
   mobileReverse?: string;
+  previewOnLoad?: boolean;
 };
 
 const rows: Step[][] = [
@@ -25,6 +26,7 @@ const rows: Step[][] = [
     },
     {
       title: "Designs", icon: "lovable", roles: ["UX", "AI"],
+      previewOnLoad: true,
       details: "Optional Inspiration",
       reverse: "Discover new ideas\nExplore product concepts",
       mobileReverse: "Discover new ideas\nExplore concepts",
@@ -86,7 +88,7 @@ function StepCard({ step }: { step: Step }) {
 
   if (!step.reverse) return front;
   return (
-    <FlipCard title={step.title} front={front}>
+    <FlipCard title={step.title} front={front} previewOnLoad={step.previewOnLoad}>
       <span className="workflow-face workflow-back">
         <span className="workflow-label">AI <Icon name="AI" /></span>
         <Copy text={step.reverse} mobile={step.mobileReverse} />
